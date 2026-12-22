@@ -1,3 +1,4 @@
+![JT](android-chrome-192x192.png)
 # toalu.github.io
 # James Toalu
 - LinkedIn at [https://www.linkedin.com/in/jamestoalu/](https://www.linkedin.com/in/jamestoalu/)
